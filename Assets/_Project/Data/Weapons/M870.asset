@@ -20,16 +20,16 @@ MonoBehaviour:
   gunIcon: {fileID: 21300000, guid: c5440bcc63a7dad4a9413a28d1978be2, type: 3}
   gunPrefab: {fileID: 1782458673767181581, guid: de78da808e3fa704fa4e410fd4ceccaf, type: 3}
   pickupPrefab: {fileID: 5531797214635404002, guid: 34ccefbd050006e47a0fb24cadd3efc2, type: 3}
-  gunDamage: 10
+  gunDamage: 30
   headDamageMultiplier: 3
-  gunRange: 100
-  fireRate: 1
-  bulletForce: 2.5
+  gunRange: 50
+  fireRate: 1.2
+  bulletForce: 5
   pelletPerShot: 9
-  pelletSpreadMultiplier: 1
+  pelletSpreadMultiplier: 2.5
   hasScope: 0
   isSniper: 0
-  reserveAmmo: 30
+  reserveAmmo: 42
   magazineSize: 6
   isIncremental: 1
   drawClip: {fileID: 8300000, guid: 041a380611a93c84a922e4129041761d, type: 3}

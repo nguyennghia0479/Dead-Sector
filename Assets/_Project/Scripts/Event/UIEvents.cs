@@ -3,7 +3,10 @@ using UnityEngine;
 
 public static class UIEvents
 {
+    public static event Action OnPlayGameBtnClicked;
+    public static event Action<MapSO> OnMapSelected;
     public static event Action OnNewGameBtnClicked;
+    public static event Action OnRetryBtnClicked;
     public static event Action OnMainMenuBtnClicked;
     public static event Action OnGameInputsBtnClicked;
     public static event Action OnSettingsBtnClicked;
@@ -11,9 +14,26 @@ public static class UIEvents
     public static event Action<float> OnSensitivitySliderChanged;
     public static event Action<float> OnButtonClicked;
 
+    public static void RaisePlayGameButtonClicked()
+    {
+        OnPlayGameBtnClicked?.Invoke();
+        RaiseButtonClicked();
+    }
+
+    public static void RaiseMapSelected(MapSO map)
+    {
+        OnMapSelected?.Invoke(map);
+        RaiseButtonClicked();
+    }
+
     public static void RaiseNewGameButtonClicked()
     {
         OnNewGameBtnClicked?.Invoke();
+    }
+
+    public static void RaiseRetryButtonClicked()
+    {
+        OnRetryBtnClicked?.Invoke();
         RaiseButtonClicked();
     }
 

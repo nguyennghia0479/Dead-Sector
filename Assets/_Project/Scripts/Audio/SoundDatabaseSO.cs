@@ -2,7 +2,7 @@ using UnityEngine;
 
 public enum SoundType
 {
-    ButtonClicked, PickupItem, ZombieScream, ConcreteHit, MetalHit, DirtHit, HumanHit, WoodHit
+    ButtonClicked, PickupItem, ZombieScream, ConcreteHit, MetalHit, DirtHit, HumanHit, WoodHit, GameOver
 }
 
 [CreateAssetMenu(fileName = "SoundDatabaseSO", menuName = "Scriptable Objects/SoundDatabaseSO")]

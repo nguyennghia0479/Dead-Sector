@@ -6,7 +6,7 @@ public class SurfaceHitEffect
 {
     [Header("Surface Hit Settings")]
     [SerializeField] private GameObject defaultVFX;
-    [SerializeField] private float lifeTime = 5f;
+    [SerializeField] private float lifeTime = 2f;
 
     [Space]
     [SerializeField] private HitEffect[] hitEffects;
@@ -46,9 +46,10 @@ public class SurfaceHitEffect
         if (hit.collider == null) return;
 
         HitEffect hitEffect = GetHitEffect(hit);
-        GameObject hitVFX = hitEffect != null ? hitEffect.hitVFX : defaultVFX;
-        float volume = hitEffect != null ? hitEffect.volume : 1f;
+        if (hitEffect == null) return;
 
+        GameObject hitVFX = hitEffect.hitVFX;
+        float volume = hitEffect.volume;
         if (hitVFX != null)
         {
             GameObject hitPool = ObjectPoolManager.Instance.GetPool(hitVFX, hit.point, Quaternion.LookRotation(hit.normal));

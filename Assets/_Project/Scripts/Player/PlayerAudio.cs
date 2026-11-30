@@ -21,6 +21,7 @@ public class PlayerAudio
     [SerializeField] private AudioClip[] hurtClips;
     [SerializeField] private AudioClip[] deadClips;
     [SerializeField] private AudioClip[] breathClips;
+    [SerializeField] private AudioClip[] panicClips;
 
 
     public void HandleFootsteps(bool isMoving, bool isSprinting, bool isCrouching, bool isGrounded)
@@ -32,7 +33,7 @@ public class PlayerAudio
         {
             if (intervalTimer > 0)
                 PlayFootstepSFX();
-            
+
             intervalTimer = 0f;
             return;
         }
@@ -85,16 +86,16 @@ public class PlayerAudio
         PlayRandomClip(breathClips);
     }
 
+    //public void PlayPanicSFX()
+    //{
+    //    PlayRandomClip(panicClips);
+    //}
+
     private void PlayRandomClip(AudioClip[] clips)
     {
         if (clips == null || clips.Length == 0) return;
 
-        AudioClip clip;
-        if (clips.Length > 1)
-            clip = clips[Random.Range(0, clips.Length)];
-        else
-            clip = clips[0];
-
+        AudioClip clip = clips[Random.Range(0, clips.Length)];
         playerSource.PlayOneShot(clip);
     }
 }

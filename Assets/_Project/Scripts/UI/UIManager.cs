@@ -11,6 +11,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] private MainMenuUI mainMenuUI;
     [SerializeField] private MainGameUI mainGameUI;
     [SerializeField] private PauseGameUI pauseGameUI;
+    [SerializeField] private MapSelectUI mapSelectUI;
     [SerializeField] private GameInputsUI gameInputsUI;
     [SerializeField] private SettingsUI settingsUI;
     [SerializeField] private CreditsUI creditsUI;
@@ -30,6 +31,7 @@ public class UIManager : MonoBehaviour
     {
         UIEvents.OnNewGameBtnClicked += HandleNewGameButtonClicked;
         UIEvents.OnMainMenuBtnClicked += HandleMainMenuButtonClicked;
+        UIEvents.OnPlayGameBtnClicked += HandlePlayGameButtonClicked;
         UIEvents.OnGameInputsBtnClicked += HandleGameInputsBtnClicked;
         UIEvents.OnSettingsBtnClicked += HandleSettingsBtnClicked;
         UIEvents.OnCreditsBtnClicked += HandleCreditsBtnClicked;
@@ -41,6 +43,7 @@ public class UIManager : MonoBehaviour
     {
         UIEvents.OnNewGameBtnClicked -= HandleNewGameButtonClicked;
         UIEvents.OnMainMenuBtnClicked -= HandleMainMenuButtonClicked;
+        UIEvents.OnPlayGameBtnClicked -= HandlePlayGameButtonClicked;
         UIEvents.OnGameInputsBtnClicked -= HandleGameInputsBtnClicked;
         UIEvents.OnSettingsBtnClicked -= HandleSettingsBtnClicked;
         UIEvents.OnCreditsBtnClicked -= HandleCreditsBtnClicked;
@@ -75,6 +78,12 @@ public class UIManager : MonoBehaviour
         mainGameUI.EnableMainGameUI(false);
         pauseGameUI.EnableMainGameUI(false);
         ClosePanels();
+    }
+
+    private void HandlePlayGameButtonClicked()
+    {
+        SwitchToPanelActive(mapSelectUI.gameObject);
+        mapSelectUI.EnableMapSelectUI();
     }
 
     private void HandleGameInputsBtnClicked()

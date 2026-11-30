@@ -17,6 +17,9 @@ public class SafeZone : MonoBehaviour
         if ((playerLayer.value & (1 << other.gameObject.layer)) == 0) return;
 
         if (other.TryGetComponent<PlayerController>(out var player))
+        {
+            //player.HandlePanicSFX();
             GameEvents.RaiseSafeZoneExited(player);
+        }
     }
 }
