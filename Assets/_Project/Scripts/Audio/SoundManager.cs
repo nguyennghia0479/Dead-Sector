@@ -19,6 +19,7 @@ public class SoundManager : MonoBehaviour
         GameEvents.OnItemPicked += HandleItemPicked;
         GameEvents.OnWaveStarted += HandleWaveStarted;
         GameEvents.OnBulletHit += HandleBulletHit;
+        GameEvents.OnPlayerDeath += HandlePlayerDeath;
     }
 
     private void OnDisable()
@@ -28,6 +29,7 @@ public class SoundManager : MonoBehaviour
         GameEvents.OnItemPicked -= HandleItemPicked;
         GameEvents.OnWaveStarted -= HandleWaveStarted;
         GameEvents.OnBulletHit -= HandleBulletHit;
+        GameEvents.OnPlayerDeath -= HandlePlayerDeath;
     }
 
     private void PlaySound(AudioClip clip, Vector3 position, float volume)
@@ -70,5 +72,12 @@ public class SoundManager : MonoBehaviour
         AudioClip clip = soundDatabaseSO.GetRandomClipByType(soundType);
         if (clip != null)
             PlaySound(clip, position, volume);
+    }
+
+    private void HandlePlayerDeath()
+    {
+        //AudioClip clip = soundDatabaseSO.GetRandomClipByType(SoundType.GameOver);
+        //if (clip != null)
+        //    PlaySound(clip, Vector3.zero, 1f);
     }
 }

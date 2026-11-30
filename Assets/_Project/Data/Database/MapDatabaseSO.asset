@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a3de8f1534dfb1468105ae1e1ee5d85, type: 3}
+  m_Name: MapDatabaseSO
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDatabaseSO
+  maps:
+  - {fileID: 11400000, guid: 2fd5eb8f220b5f243876a71e0548a9b8, type: 2}
+  - {fileID: 11400000, guid: f58bd5cb227fe9f43abbe48724206924, type: 2}
+  - {fileID: 11400000, guid: f36fe37153ee99544a4ed1416afeae3a, type: 2}
+  - {fileID: 11400000, guid: 4ec735da7d01fd846a2f612b43a3c29f, type: 2}

@@ -231,6 +231,11 @@ public class PlayerController : EntityController
         playerAudio.HandleLanding(isGrounded);
     }
 
+    //public void HandlePanicSFX()
+    //{
+    //    playerAudio.PlayPanicSFX();
+    //}
+
     private void HandleMainCameraFOV()
     {
         if (gunAssigned != null)

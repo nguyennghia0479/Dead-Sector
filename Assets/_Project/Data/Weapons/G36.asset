@@ -10,32 +10,32 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ee29a4943ac0e8446ab03d1c6543be79, type: 3}
-  m_Name: M4A1
+  m_Name: G36
   m_EditorClassIdentifier: Assembly-CSharp::GunSO
-  baseChance: 7
+  baseChance: 8
   chanceIncreasePerWave: 0.3
   maxChance: 20
-  dropWeight: 21
-  gunName: M4A1
-  gunIcon: {fileID: 21300000, guid: e6de3b4601b1f054b9cefeaa48144050, type: 3}
-  gunPrefab: {fileID: 4555260352245357839, guid: bda03769b94bf2145bf434f99c92f0c1, type: 3}
-  pickupPrefab: {fileID: 6793667053643537570, guid: dc08235acd73aff4d93fbcad2cd72f2a, type: 3}
-  gunDamage: 18
+  dropWeight: 24
+  gunName: G36
+  gunIcon: {fileID: 21300000, guid: 5deddad7ee0748041ac5e8908154402d, type: 3}
+  gunPrefab: {fileID: 464174545074305150, guid: a788446a5cafa4c4caf144ceb40c808c, type: 3}
+  pickupPrefab: {fileID: 9026381826743856282, guid: eabe37934ef62674caa27db89524af9b, type: 3}
+  gunDamage: 20
   headDamageMultiplier: 2.5
-  gunRange: 100
-  fireRate: 0.2
+  gunRange: 150
+  fireRate: 0.15
   bulletForce: 10
   pelletPerShot: 1
   pelletSpreadMultiplier: 1
   hasScope: 1
   isSniper: 0
-  reserveAmmo: 90
+  reserveAmmo: 120
   magazineSize: 30
   isIncremental: 0
-  drawClip: {fileID: 8300000, guid: a8e2ddfc43d1aad428b031f916ece0fe, type: 3}
+  drawClip: {fileID: 8300000, guid: cbff9c2b06c76e74caf08ca510478086, type: 3}
   hideClip: {fileID: 8300000, guid: 9076ce41652ae104996141c0fa757773, type: 3}
   noAmmoClip: {fileID: 8300000, guid: e9e97c65726ffd04cb0c948f1866f71d, type: 3}
-  shootClip: {fileID: 8300000, guid: 0bb7daa66e166314eb6fc6c6db8fca35, type: 3}
-  reloadClip: {fileID: 8300000, guid: f403143d6ab011b498f316cc1389825c, type: 3}
+  shootClip: {fileID: 8300000, guid: 034aeb4dcaa88d84cb6791874a811a9c, type: 3}
+  reloadClip: {fileID: 8300000, guid: 06208ac3037bfbd40946aa00f87ccd16, type: 3}
   reloadLoopClip: {fileID: 0}
   reloadnEndClip: {fileID: 0}

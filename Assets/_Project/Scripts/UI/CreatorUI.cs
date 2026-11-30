@@ -17,7 +17,7 @@ public class CreatorUI : MonoBehaviour
 
     public void OpenURL()
     {
-        //play button sound
+        UIEvents.RaiseButtonClicked();
         Application.OpenURL(url);
     }
 }

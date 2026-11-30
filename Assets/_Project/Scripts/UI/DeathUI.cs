@@ -129,7 +129,7 @@ public class DeathUI : MonoBehaviour
     private void OnRetryButtonClicked()
     {
         HideDeathUI();
-        uiManager.DoLoading(() => UIEvents.RaiseNewGameButtonClicked());
+        uiManager.DoLoading(() => UIEvents.RaiseRetryButtonClicked());
     }
 
     private void OnMainMenuButtonClicked()

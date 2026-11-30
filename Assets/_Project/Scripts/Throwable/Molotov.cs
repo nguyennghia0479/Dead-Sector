@@ -27,8 +27,8 @@ public class Molotov : Throwable
         int hitAmount = Physics.OverlapSphereNonAlloc(transform.position, explosionRadius, hitColliders, hitLayer);
         for (int i = 0; i < hitAmount; i++)
         {
-            if (hitColliders[i].TryGetComponent<IDamageable>(out var damageable))
-                damageable.TakeMolotovHit(explosionDamage, burnDamage);
+            IDamageable damageable = hitColliders[i].GetComponentInParent<IDamageable>();
+            damageable?.TakeMolotovHit(explosionDamage, burnDamage);
         }
 
         explosionEffect.gameObject.SetActive(true);

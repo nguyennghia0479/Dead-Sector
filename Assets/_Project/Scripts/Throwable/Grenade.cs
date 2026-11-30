@@ -15,7 +15,8 @@ public class Grenade : Throwable
         int hitAmount = Physics.OverlapSphereNonAlloc(transform.position, explosionRadius, hitColliders, hitLayer);
         for (int i = 0; i < hitAmount; i++)
         {
-            if (hitColliders[i].TryGetComponent<IDamageable>(out var damageable))
+            IDamageable damageable = hitColliders[i].GetComponentInParent<IDamageable>();
+            if (damageable != null)
             {
                 damageable.TakeGrenadeHit(explosionDamage, explosionForce, transform.position, explosionRadius, upwardsModifier);
                 return;

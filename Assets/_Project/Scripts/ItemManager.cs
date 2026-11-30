@@ -19,15 +19,19 @@ public class ItemManager : MonoBehaviour
 
     private void OnEnable()
     {
+        UIEvents.OnNewGameBtnClicked += HandleNewGameButtonClicked;
+
         GameEvents.OnWaveCompleted += HandleWaveCompleted;
     }
 
     private void OnDisable()
     {
+        UIEvents.OnNewGameBtnClicked -= HandleNewGameButtonClicked;
+
         GameEvents.OnWaveCompleted -= HandleWaveCompleted;
     }
 
-    private void Start()
+    private void HandleNewGameButtonClicked()
     {
         itemSpawnPoint = FindAnyObjectByType<ItemSpawnPoint>();
     }

@@ -51,7 +51,6 @@ public class WaveManager : MonoBehaviour
 
     private void Start()
     {
-        enemySpawnPoint = FindAnyObjectByType<EnemySpawnPoint>();
         GameObject playerObject = GameObject.FindWithTag("Player");
         player = playerObject.GetComponent<PlayerController>();
     }
@@ -114,6 +113,7 @@ public class WaveManager : MonoBehaviour
 
     private void HandleNewGameButtonClicked()
     {
+        enemySpawnPoint = FindAnyObjectByType<EnemySpawnPoint>();
         if (spawnWaveRoutine != null)
             StopCoroutine(spawnWaveRoutine);
 

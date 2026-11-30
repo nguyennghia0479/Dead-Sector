@@ -7032,56 +7032,44 @@ MonoBehaviour:
     recoilRot: {x: -5, y: 2, z: 0}
     returnSpeed: 10
     recoverSpeed: 8
-    aimRecoilMultiplier: 0.25
+    aimRecoilMultiplier: 0.05
   bulletTracer:
     bulletPrefab: {fileID: 6541497444962136807, guid: d1af02f20c0f7e04da4c3df41f22c0f7, type: 3}
     moveSpeed: 500
     lifeTime: 2
   surfaceHitEffect:
     defaultVFX: {fileID: 1816037574618450646, guid: 40aa256f424685e46aac089a70511235, type: 3}
-    defaultSoundType: 4
-    defaultSFX: {fileID: 8300000, guid: 837765465950a6b40ab945677106bb2c, type: 3}
-    lifeTime: 5
+    lifeTime: 2
     hitEffects:
     - physicsMaterials:
       - {fileID: 13400000, guid: be8dd7a9129e66448aefb4bd02d9436f, type: 2}
       tags:
       - Concrete
       hitVFX: {fileID: 835317673384127488, guid: 03816382a868dd749823c761a259ebb1, type: 3}
-      soundType: 3
-      hitSFX: {fileID: 8300000, guid: ee916bf16c3148e469040d0165f7628c, type: 3}
       volume: 1
     - physicsMaterials:
       - {fileID: 13400000, guid: 27528cbca77d1e742aaeffbfe7efed9f, type: 2}
       tags:
       - Dirt
       hitVFX: {fileID: 6718254973854376030, guid: 8d5ed694f51e1d3409722243e240db9b, type: 3}
-      soundType: 5
-      hitSFX: {fileID: 8300000, guid: ebb1967173bd1224ea29c12f19a1b781, type: 3}
       volume: 1
     - physicsMaterials:
       - {fileID: 13400000, guid: caeb94136aab2f74eaeeb4a32fd5cc2f, type: 2}
       tags:
       - Metal
       hitVFX: {fileID: 1816037574618450646, guid: 40aa256f424685e46aac089a70511235, type: 3}
-      soundType: 4
-      hitSFX: {fileID: 8300000, guid: 837765465950a6b40ab945677106bb2c, type: 3}
       volume: 1
     - physicsMaterials:
       - {fileID: 13400000, guid: 8203a6d72cd21a64894bbef02507a7a4, type: 2}
       tags:
       - Enemy
       hitVFX: {fileID: 723128403654289039, guid: 0f9432862f1d90a41a71eaf6b185a751, type: 3}
-      soundType: 6
-      hitSFX: {fileID: 8300000, guid: 89751fdc7aca61946b8f7adbbbcd2219, type: 3}
       volume: 1
     - physicsMaterials:
       - {fileID: 13400000, guid: c10016e288758c743984dde877bd3b0c, type: 2}
       tags:
       - Wood
       hitVFX: {fileID: 8103777959374963110, guid: ede03aa355c30b749b7147b85eaff706, type: 3}
-      soundType: 7
-      hitSFX: {fileID: 8300000, guid: 3aec82f0738ac174bb8e01b596eac3f3, type: 3}
       volume: 1
   gunAiming:
     aimPosition: {x: -0.103, y: 0.048, z: -0.135}
@@ -7101,10 +7089,10 @@ MonoBehaviour:
     useScopeDebug: 0
     lensAspectRatio: 1.7
   gunAccuracy:
-    idleSpread: 0.35
-    walkSpread: 1.5
-    sprintSpread: 3
-    aimSpread: 0.02
+    idleSpread: 0.4
+    walkSpread: 1.7
+    sprintSpread: 4
+    aimSpread: 0.01
     spreadChangeSpeed: 12
     spreadReturnSpeed: 2.5
     shotPerSpread: 0.35

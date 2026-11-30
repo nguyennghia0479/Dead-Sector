@@ -39,3 +39,6 @@ MonoBehaviour:
   - soundType: 7
     clips:
     - {fileID: 8300000, guid: 3aec82f0738ac174bb8e01b596eac3f3, type: 3}
+  - soundType: 8
+    clips:
+    - {fileID: 8300000, guid: 7a1d3802f64fdc74da24576a154ea9ee, type: 3}
